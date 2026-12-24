@@ -1,7 +1,7 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    addressable (2.9.0)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     amazing_print (3.0.0)
     ast (2.4.3)
@@ -110,7 +110,7 @@ GEM
     psych (5.5.0)
       date
       stringio
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     puma (8.0.2)
       nio4r (~> 2.0)
     racc (1.8.1)
